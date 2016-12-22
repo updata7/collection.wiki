@@ -1,2 +1,2 @@
-# python
-* [[test]]
+# just for fun
+* [[python]]
