@@ -5,3 +5,4 @@ IOSOpenDev
 insert_dylib
 MachOView
 iOSAppSigner
+如果有越狱的设备，则还需要 dumpdecrypted 对应用进行 “敲壳”
