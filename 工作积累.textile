@@ -5,5 +5,5 @@
 总结：区分于ubuntu，ubuntu可以直接./XX 运行编译出来的文件
 
 2.ubuntu 与 centos 相同功能的不同命令
-ubuntu                         centos
-netstat                          ss
+ubuntu              |             centos
+netstat             |               ss
