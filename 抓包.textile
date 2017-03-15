@@ -1,6 +1,6 @@
 环境：Mac
-工具：Wireshark
-手机：iphone
+软件：Wireshark
+工具：iphone、iphone数据线
 条件：Mac 不作为 iphone 的热点的情况下，抓包
 方法：终端下，输入 rvictl -s iphoneUUID
 最终：Wireshark 抓包 rvi0
