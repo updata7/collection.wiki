@@ -1,0 +1,13 @@
+如去微信的壳
+1、ssh root@ip  远程ios
+2、拷贝 dumpdecrypted.dylib 到ios 的微信的数据目录Documents下
+3、打开到微信的数据目录Documents 终端执行 DYLD_INSERT_LIBRARIES=dumpdecrypted.dylib /path/to/WeChat.app/WeChat
+4、如果WeChat是需要被去壳的，会生成 WeChat.decrypted,不需要的话，则WeChat不需要被去壳，直接用
+5、电脑本地执行 class-dump -H WeChat.decrypted --arch armv7  -o output/
+
+上面的armv7跟下面的指令集，可能没什么关系
+关于指令集如下参考：
+ARMv8/ARM64: iPhone 6(Plus), iPhone 5s, iPad Air(2), Retina iPad Mini(2,3)
+ARMv7s: iPhone 5, iPhone 5c, iPad 4 
+ARMv7: iPhone 3GS, iPhone 4, iPhone 4S, iPod 3G/4G/5G, iPad, iPad 2, iPad 3, iPad Mini   
+ARMv6: iPhone, iPhone 3G, iPod 1G/2G
