@@ -1,0 +1,19 @@
+1、下载安装macports，会一直等待在running script的界面，终止，然后到终端执行 sudo port -v selfupdate
+2、安装DPKG文件（该文件用于打包.deb文件） 在终端输入如下：
+    sudo port -f install dpkg
+3、安装those工具 打开终端，配置theos的环境变量，官方默认是/opt/theos
+    export THEOS=/opt/theos
+4、下载兼容iosopendev的those版本
+    git clone -b stableversion https://github.com/haorenqq/theos/ $THEOS
+5、下载 iosopendev 相关文件 https://github.com/LengYi/iosOpenDev.git
+6、步骤5下载的文件，里面应该有8个文件，
+    iPhoneOS开头的四个文件放到/应用程序/Xcode/Content/Developer/Platforms/IphoneOS.platform/Developer/Library/Xcode/Specifications文件夹下（如果没有，请自己创建一个），
+    iPhone Simulator 开头的另外四个文件放入/应用程序/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Specifications文件夹下(如果没有，请同样创建一个)。
+    另外在/应用程序/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/文件夹下创建usr文件夹，usr文件夹下再创建一个名为bin的文件夹
+7、官方下载 iosopendev，并安装
+    安装失败后，我们进入系统根目录的opt文件夹，会发现已经有了iosopendevsetup文件夹，我们在iosopendevsetup/bin看到有一个脚本iod-setup。
+    终端运行
+        sudo ./iod-setup base
+    指定最新xcode sdk：
+        sudo ./iod-setup sdk -sdk iphoneos
+8、大功告成。启动xcode，新建工程，就可以看到iOSOpenDev了。
