@@ -32,5 +32,5 @@
       2.4.4 拷贝debugserver 到手机 scp debugserver root@yourPhoneIp:/usr/bin/
       2.4.5 如果使用失败先看下debugserver有没有可执行权限，如果没有，则给予r权限：
             chmod 777 /usr/bin/debugserver
-4、手机端，执行命令：debugserver *:1212 -a "WeChat"    --假设是对WeChat这个app
-3、mac端，执行 lldb，然后 process connect connect://yourPhoneIp:1212
+3、手机端，执行命令：debugserver *:1212 -a "WeChat"    --假设是对WeChat这个app
+4、mac端，执行 lldb，然后 process connect connect://yourPhoneIp:1212
