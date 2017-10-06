@@ -2,3 +2,5 @@
    unzip -q  src_path/xxx.ipa -d dst_path
 2、压缩 成ipa 命令：
    zip -qr dst_path/xxx.ipa src_path/Payload
+3、查看可执行文件架构命令：
+   lipo -info dst_path/executable_software
