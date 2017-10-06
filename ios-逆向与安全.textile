@@ -1,0 +1,2 @@
+1、解压 ipa 命令：
+   unzip -q  src_path/xxx.ipa -d dst_path
