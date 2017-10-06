@@ -6,3 +6,5 @@
    lipo -info dst_path/executable_software
 4、提取某个可执行文件的架构（也叫瘦身）命令，以debugserver为例：
    lipo -thin arm64 ./debugserver -output ./debugserver
+5、class-dump 导出解密的可执行文件的头文件命令：
+   class-dump src_XXX -H -o dst_path/XXX
