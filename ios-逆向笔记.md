@@ -16,7 +16,7 @@
 
 	cy# UIApp.keyWindow.recursiveDescription().toString() 有自动换行 一般用这个
 
-### 栗子 button 得调用class及method
+### 栗子 button 的调用class及method
 	cy# button = #address
 	cy# [button allTargets]
 	[NSSet setWithArray:@[#"<WCAccountLoginControlLogic: 0x17965090>"]]]
