@@ -11,12 +11,12 @@
 	命令行 cycript -p bid 直接附加到进程
 	可看ui层次、内存等，也可以运行自己的cycript脚本
 
-### 打印当前界面
+* 打印当前界面
 	cy# [[UIApp keyWindow] recursiveDescription] 没有自动换行不方便查看subview和superview
 
 	cy# UIApp.keyWindow.recursiveDescription().toString() 有自动换行 一般用这个
 
-### 栗子 button 的调用class及method
+* 栗子 button 的调用class及method
 	cy# button = #address
 	cy# [button allTargets]
 	[NSSet setWithArray:@[#"<WCAccountLoginControlLogic: 0x17965090>"]]]
