@@ -1,4 +1,4 @@
-#ios 逆向笔记
+# ios 逆向笔记
 
 10系统以上SSH连接不上
 cydia -> 添加源 http://apt.abcydia.com -> 搜索 Dropbear 安装
