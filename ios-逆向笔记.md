@@ -42,4 +42,5 @@ iphone 连接 mac 调试 会在手机 /Application/usr/bin/ 下生成 debugserve
 1、iphone： debugserver -x backboard \*:1234 target
 
 2、mac: lldb
+<br>
         process connect connect://ip:1234
