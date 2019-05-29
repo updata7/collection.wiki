@@ -65,4 +65,3 @@ iphone 连接 mac 调试 会在手机 /Application/usr/bin/ 下生成 debugserve
 2、mac: lldb
 	process connect connect://ip:1234
 ```
-![test](/Users/chenk/Documents/ours/Dad/回忆/IMG_20180626_201942.jpg)
