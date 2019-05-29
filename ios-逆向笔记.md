@@ -39,6 +39,6 @@
 	iphone 连接 mac 调试 会在手机 /Application/usr/bin/ 下生成 debugserver
 	拷贝 debugserver 到电脑 之后用 lipo 瘦身成 iphone对应ARM的格式，然后拷贝到 iphone /usr/bin/ 之后：
 
-	1、iphone： debugserver -x backboard \*:1234 target
+	1、iphone： debugserver -x backboard *:1234 target
 	2、mac: lldb
 		process connect connect://ip:1234
