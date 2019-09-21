@@ -3,10 +3,9 @@
 ## 下载安装xdebug
 
 - 浏览器上输出phpinfo()的信息，然后右键，查看网页源代码，全部复制
-
   ![1569051729359](C:\Users\74750\Desktop\1.png)
 
-- https://xdebug.org/wizard.php进入这个网址，将刚才复制的源代码，放进去，然后点击 analyse my phpinfo() output
+- https://xdebug.org/wizard.php 进入这个网址，将刚才复制的源代码，放进去，然后点击 analyse my phpinfo() output
 
   ![1569037626333](C:\Users\74750\Desktop\2.png)
 
