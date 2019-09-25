@@ -50,3 +50,6 @@
 	1、iphone： debugserver -x backboard *:1234 target
 	2、mac: lldb
 	process connect connect://ip:1234
+
+## FLEXLoader
+        越狱插件，可以在手机上直观显示ui
