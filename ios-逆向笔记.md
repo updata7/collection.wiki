@@ -39,6 +39,14 @@
 ## otool 查看是否有加壳
 	otool -l xxx.decrypted | grep crypt
 
+        cryptoff 16384
+        cryptsize 34816000
+        cryptid 1
+        cryptoff 16384
+        cryptsize 39239680
+        cryptid 1
+
+        cryptid 为1表示未砸壳
 ## lipo 给脱壳的程序瘦身
 	lipo -thin armv7 xxx.decrypted -output xxx_armv7.decrypted
 	lipo -thin armv64 xxx.decrypted -output xxx_arm64.decrypted
