@@ -1,5 +1,3 @@
-# 使用[frida-iOS-dump]((https://github.com/AloneMonkey/frida-ios-dump))遇到问题及解决方法
-
 ## 问题1
 
 CryptographyDeprecationWarning: Support for unsafe construction of public numbers from encoded data will be removed in a future version. Please use EllipticCurvePublicKey.from_encoded_point  self.curve, Q_S_bytes
