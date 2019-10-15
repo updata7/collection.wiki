@@ -9,7 +9,7 @@
 
 * [frida-ios-dump](https://github.com/AloneMonkey/frida-ios-dump)
 
-        手机需要安装 frida，添加源 https://build.frida.re/frida/
+        手机需要安装 frida，添加源 https://build.frida.re
 
 # class-dump
 
