@@ -61,3 +61,8 @@
 
 ## FLEXLoader
         越狱插件，可以在手机上直观显示ui
+
+## Tweak项目，不连接数据线到电脑，查看日志
+        1、cydia 下载安装 syslogd to /var/log/syslog，添加源：BigBoss 一般自带
+        2、grep xxx /var/log/syslog 可以查看NSLog输出的日志，如NSLog(@"xxx log");
+        3、清空日志，远程到设备，cat /dev/null > /var/log/syslog
