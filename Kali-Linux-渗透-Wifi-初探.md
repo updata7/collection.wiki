@@ -16,7 +16,7 @@
 
 - 针对要破解的WiFi重新开启监听记录
 
-  ​	 airodump-ng -w 文件名 -c [监听频道] wlan0mon
+  ​	 airodump-ng -w 文件名 --bssid [路由器的MAC地址] -c [监听频道CH] wlan0mon
 
 - 打开另一个shell窗口运行(强制断开连接到路由器的设备，以便在它再次连接时捕获它的认证包)
 
