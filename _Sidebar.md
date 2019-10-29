@@ -17,4 +17,4 @@
 * [[宝塔建站遇到的问题及解决办法]]
 * [[使用frida-iOS-dump遇到的问题及解决]]
 * [[git使用]]
-* [[kill linux 渗透 wifi 初探]]
+* [[Kali Linux 渗透 Wifi 初探]]
