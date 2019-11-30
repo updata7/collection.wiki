@@ -27,5 +27,5 @@
      方法三
          修改默认端口号22
          vi /etc/ssh/sshd_config
-         改完重启sshd服务 /etc/init.d/sshd restart
+         改完重启sshd服务 systemctl restart sshd.service
          之后设置防火墙，放行新端口号即可
